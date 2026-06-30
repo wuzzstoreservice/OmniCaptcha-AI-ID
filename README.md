@@ -18,15 +18,11 @@
 
 ## 🎥 实战演练演示 (Demo Video)
 
-系统通过 AI 全自动通过 7 大复杂验证码场景的实况录屏：
+点击下方播放框或链接，查看本系统利用 AI 全自动通过 7 大复杂验证码场景的实况录屏：
 
-<p align="center">
-  <video src="https://github.com/xilib/OmniCaptcha-AI/raw/main/%E7%A4%BA%E4%BE%8B.mp4" controls="controls" width="80%" style="max-width: 720px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
-    您的浏览器不支持 HTML5 video 播放标签，请点击链接下载观看：<a href="./示例.mp4">下载 示例.mp4</a>
-  </video>
-</p>
+https://github.com/xilib/OmniCaptcha-AI/raw/main/%E7%A4%BA%E4%BE%8B.mp4
 
-> 💡 **提示**：如果在国内网络或移动端无法直接加载上方播放框，可以 [点击此处下载并观看 示例.mp4](./示例.mp4)。
+*(注：如果在您的网络环境下 GitHub 视频加载缓慢，可点击直接下载观看 [👉 示例.mp4](./示例.mp4))*
 
 ---
 
