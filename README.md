@@ -18,11 +18,11 @@
 
 ## 🎥 实战演练演示 (Demo Video)
 
-点击下方播放框或链接，查看本系统利用 AI 全自动通过 7 大复杂验证码场景的实况录屏：
+系统通过 AI 全自动识别并攻破 7 大复杂验证码场景的实况录屏演示：
 
-https://github.com/xilib/OmniCaptcha-AI/raw/main/%E7%A4%BA%E4%BE%8B.mp4
+![OmniCaptcha-AI 演示视频](./demo.mp4)
 
-*(注：如果在您的网络环境下 GitHub 视频加载缓慢，可点击直接下载观看 [👉 示例.mp4](./示例.mp4))*
+*(注：如果在您的网络环境下 GitHub 视频加载缓慢，可点击直接下载观看 [👉 demo.mp4](./demo.mp4))*
 
 ---
 
