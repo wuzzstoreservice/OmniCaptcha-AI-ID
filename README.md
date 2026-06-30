@@ -16,13 +16,13 @@
 
 ---
 
-## 🎥 实战演练演示 (Demo Video)
+## 🎥 实战演练演示 (Demo Preview)
 
-系统通过 AI 全自动识别并攻破 7 大复杂验证码场景的实况录屏演示：
+本系统利用 AI 全自动识别并攻破 7 大复杂验证码场景的实况演练（动图循环自动播放）：
 
-![OmniCaptcha-AI 演示视频](./demo.mp4)
-
-*(注：如果在您的网络环境下 GitHub 视频加载缓慢，可点击直接下载观看 [👉 demo.mp4](./demo.mp4))*
+<p align="center">
+  <img src="./demo.gif" width="60%" style="max-width: 480px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" alt="OmniCaptcha-AI 演示动图">
+</p>
 
 ---
 

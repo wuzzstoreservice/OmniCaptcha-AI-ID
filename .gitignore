@@ -2,9 +2,11 @@
 *.dll
 *.so
 *.dylib
+*.mp4
 test.bin
 *.log
 *.csv
 .env
 .DS_Store
 /results/
+
